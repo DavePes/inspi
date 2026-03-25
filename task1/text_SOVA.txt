@@ -1,0 +1,22 @@
+Dobrý den,
+
+v příloze Vám posílám řešení problému batohu.
+
+Jako selekci jsem zkoušel turnajovou i ruletovou, pro finální řešení jsem použil turnajovou (v kódu selection2). Crossover a mutace jsou převzaté ze cvičení.
+
+Jedinec v populaci je reprezentovaný pomocí nul a jedniček, kde jednička na i-tém místě znamená, že daný jedinec obsahuje i-tý předmět (od začátku daného souboru).
+
+Inicializace populace generuje náhodné jedince, s úpravou, že populace je generována tak, aby měla váhu menší nebo rovnou kapacitě batohu.
+
+Fitness funkce je definována jako suma cen předmětů v jedinci, pokud je váha menší nebo rovna kapacitě, jinak je hodnota fitness rovna převrácené hodnotě sumy vah (1 / suma vah).
+
+Dále jsem upravil mutaci tak, že pokud by mutací vznikl jedinec s váhou přesahující kapacitu batohu, mutace se neprovede. Mutace je aplikována pouze na náhodně vybraných délka jedince / 10 bitech. Tento poměr jsem zvolil experimentálně.
+
+Program se spouští s parametry definovanými na začátku kódu (řádky 6–10). Pro oba vstupní soubory (input100.txt a input1000.txt) jsem použil stejné parametry, kromě názvu souboru (fileName).
+
+Použité seedy jsou 438 pro input_100 a 902 pro input_1000. Nejlepší dosažený výsledek byl 53189, nicméně u tohoto běhu nebyl nastaven seed, proto přikládám i druhý nejlepší reprodukovatelný výsledek.
+
+Nalezené řešení není optimální, ale myslím, že se optimu blíží. 
+
+S pozdravem
+David Pešek
